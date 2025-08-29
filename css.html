@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">ePortfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fullstackdevelopment.html">Full Stack Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-4">CSS - Cascading Style Sheets</h1>
+        <p>CSS is a stylesheet language used to control the presentation of web pages. It allows developers to style HTML elements, create responsive layouts, and add animations, ensuring a visually appealing and consistent user experience across devices.</p>
+
+        <h3>Key Features of CSS</h3>
+        <ul>
+            <li><strong>Selectors:</strong> Target elements using classes, IDs, or attributes (e.g., <code>.class</code>, <code>#id</code>).</li>
+            <li><strong>Flexbox and Grid:</strong> Enable complex, responsive layouts with minimal code.</li>
+            <li><strong>Animations and Transitions:</strong> Add dynamic effects like fades, slides, or hovers.</li>
+            <li><strong>Media Queries:</strong> Adapt styles based on device size or orientation.</li>
+            <li><strong>Pseudo-classes:</strong> Style elements based on state, like <code>:hover</code> or <code>:focus</code>.</li>
+        </ul>
+
+        <h3>Demo 1: CSS Flexbox Layout</h3>
+        <p>Below is a flexbox layout with three boxes that adjust based on screen size. This demonstrates CSS's ability to create responsive designs. The styles are defined in <code>styles.css</code>.</p>
+        <div class="flex-container">
+            <div class="flex-box">Box 1</div>
+            <div class="flex-box">Box 2</div>
+            <div class="flex-box">Box 3</div>
+        </div>
+
+        <h3>Demo 2: CSS Animation</h3>
+        <p>Hover over the box below to see a CSS transition and animation effect, showcasing how CSS can enhance user interaction.</p>
+        <div class="demo-box">Hover Me!</div>
+
+        <h3 class="mt-4">Code Example</h3>
+        <p>The following CSS from <code>styles.css</code> defines the flexbox layout and hover effect:</p>
+        <pre>
+.flex-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.flex-box {
+    background-color: #28a745;
+    color: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+}
+.demo-box {
+    width: 200px;
+    height: 100px;
+    background-color: #007bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.3s;
+    cursor: pointer;
+}
+.demo-box:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+        </pre>
+
+        <h3>Why CSS Matters</h3>
+        <p>CSS is essential for creating visually appealing and responsive websites. It separates presentation from content, making websites easier to maintain and adapt. This portfolio uses CSS for custom styling alongside Bootstrap, ensuring a polished look across all pages.</p>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Full Stack Development ePortfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

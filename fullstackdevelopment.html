@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">ePortfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="fullstackdevelopment.html">Full Stack Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-4">What is Full Stack Development?</h1>
+        <p>Full Stack Development encompasses the creation of both the front-end (client-side) and back-end (server-side) components of a web application. A full stack developer is a versatile professional capable of working across the entire "stack" of technologies required to build a complete web solution. This portfolio focuses on front-end technologies, as no back-end is required for this assignment, but the principles of full stack development are illustrated through comprehensive front-end demos.</p>
+        
+        <h3>Components of Full Stack Development</h3>
+        <ul>
+            <li><strong>Front-End:</strong> The user-facing part of a web application, built with HTML for structure, CSS for styling, and JavaScript for interactivity. Frameworks like Bootstrap or React simplify front-end development.</li>
+            <li><strong>Back-End:</strong> The server-side logic, handling data processing, APIs, and database management. Common technologies include Node.js, Python (Django/Flask), and databases like MySQL or MongoDB.</li>
+            <li><strong>DevOps:</strong> The infrastructure layer, involving deployment, hosting, and continuous integration/delivery (CI/CD) using tools like Docker, AWS, or Git.</li>
+            <li><strong>Database Management:</strong> Storing and retrieving data efficiently using SQL or NoSQL databases.</li>
+            <li><strong>Version Control:</strong> Managing code changes with tools like Git and platforms like GitHub.</li>
+        </ul>
+
+        <h3>Why Full Stack Development?</h3>
+        <p>Full stack developers are highly valued for their ability to work across multiple layers, making them adaptable to various project needs. They can build a complete application from scratch, troubleshoot issues, and optimize performance. This portfolio demonstrates front-end skills, which are a critical part of the full stack, through a responsive website with interactive elements.</p>
+
+        <h3>Demo: Interactive Technology Stack Explorer</h3>
+        <p>This interactive demo allows you to explore the different layers of full stack development. Click a button to display details about each layer, showcasing how JavaScript can dynamically update content. This example integrates HTML, CSS, Bootstrap, and JavaScript, reflecting the front-end aspect of full stack development.</p>
+        <div class="btn-group mb-3" role="group">
+            <button class="btn btn-primary" onclick="showLayer('frontend')">Front-End</button>
+            <button class="btn btn-primary" onclick="showLayer('backend')">Back-End</button>
+            <button class="btn btn-primary" onclick="showLayer('devops')">DevOps</button>
+            <button class="btn btn-primary" onclick="showLayer('database')">Database</button>
+        </div>
+        <div id="layer-info" class="card p-3">
+            <p>Select a layer to see details.</p>
+        </div>
+
+        <h3 class="mt-4">Example in Action</h3>
+        <p>This entire ePortfolio is a practical demonstration of front-end full stack skills. The navigation bar (Bootstrap), page structure (HTML), styling (CSS), and interactivity (JavaScript) work together to create a cohesive user experience. For instance, the responsive design ensures accessibility on mobile and desktop devices, a key aspect of modern web development.</p>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Full Stack Development ePortfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

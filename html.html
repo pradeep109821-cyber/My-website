@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">ePortfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fullstackdevelopment.html">Full Stack Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-4">HTML - HyperText Markup Language</h1>
+        <p>HTML is the foundation of web development, providing the structure for all web pages. It uses tags to define elements like headings, paragraphs, images, links, and forms, which browsers render to display content. HTML5, the latest version, introduces semantic elements and multimedia support, enhancing accessibility and functionality.</p>
+
+        <h3>Key Features of HTML</h3>
+        <ul>
+            <li><strong>Semantic Elements:</strong> Tags like &lt;header&gt;, &lt;footer&gt;, &lt;article&gt;, and &lt;section&gt; provide meaningful structure, improving SEO and accessibility.</li>
+            <li><strong>Forms:</strong> Elements like &lt;form&gt;, &lt;input&gt;, and &lt;textarea&gt; enable user input, critical for interactive websites.</li>
+            <li><strong>Multimedia Support:</strong> Tags like &lt;img&gt;, &lt;audio&gt;, and &lt;video&gt; allow embedding rich content.</li>
+            <li><strong>Hyperlinks:</strong> The &lt;a&gt; tag creates links, enabling navigation between pages.</li>
+            <li><strong>Accessibility:</strong> Attributes like <code>alt</code>, <code>aria-label</code>, and proper tag usage ensure content is accessible to all users.</li>
+        </ul>
+
+        <h3>Demo: Semantic HTML Form</h3>
+        <p>Below is a simple form demonstrating semantic HTML and form elements. While this form is static (no back-end processing), it showcases proper structure and accessibility features. The source code of this page also uses semantic elements like &lt;nav&gt;, &lt;main&gt;, and &lt;footer&gt;.</p>
+        <form class="p-4 border rounded">
+            <div class="mb-3">
+                <label for="nameInput" class="form-label">Name</label>
+                <input type="text" class="form-control" id="nameInput" placeholder="Enter your name" aria-describedby="nameHelp">
+                <div id="nameHelp" class="form-text">We'll never share your name.</div>
+            </div>
+            <div class="mb-3">
+                <label for="emailInput" class="form-label">Email</label>
+                <input type="email" class="form-control" id="emailInput" placeholder="Enter your email">
+            </div>
+            <button type="button" class="btn btn-primary" onclick="alert('Form submitted (demo only)!')">Submit</button>
+        </form>
+
+        <h3 class="mt-4">Code Example</h3>
+        <p>The following code snippet shows the semantic structure used in this portfolio:</p>
+        <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;...&lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;section&gt;...&lt;/section&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;...&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+
+        <h3>Why HTML Matters</h3>
+        <p>HTML is critical because it provides the foundation for all web content. Without proper HTML structure, CSS and JavaScript cannot function effectively. This portfolio uses HTML5 to ensure semantic, accessible, and well-organized content across all pages.</p>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Full Stack Development ePortfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
